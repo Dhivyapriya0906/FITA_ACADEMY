@@ -1,0 +1,29 @@
+print("Primitive Datatype")
+print()
+a=10
+print(a)
+print(type(a))
+b=3.14
+print(b)
+print(type(b))
+c=3+8j
+print(c)
+print(type(c))
+d=False
+print(d)
+print(type(d))
+print()
+print("Non Primitive Datatype")
+print()
+l=[23,"fdf",23.4]
+s={3,4,1,3,5}
+t=(3,5,3,2)
+d={"name":"DP","id":19}
+print(l)
+print(type(l))
+print(s)
+print(type(s))
+print(d)
+print(type(d))
+print(t)
+print(type(t))
